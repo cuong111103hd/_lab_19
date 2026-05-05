@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Mối liên hệ giữa lý thuyết nền tảng về tính toán của Alan Turing và các công ty chuyên về mạng nơ-ron như NeuroDimension là gì?",
+    "reasoning": "Kết nối lịch sử -> Thuật toán -> Mạng nơ-ron -> Doanh nghiệp."
+  },
+  {
+    "question": "Thuật toán (Algorithm) đóng vai trò nền tảng như thế nào trong việc kết nối các mô hình học máy (Machine learning) dùng cho phân tích dự đoán (Predictive analytics)?",
+    "reasoning": "Kết nối lý thuyết thuật toán với ứng dụng phân tích dự đoán."
+  },
+  {
+    "question": "Những đóng góp của Alan Turing đã tạo tiền đề gì cho các tác vụ xử lý ngôn ngữ tự nhiên (NLP) hiện đại như căn chỉnh từ song ngữ (Bitext word alignment)?",
+    "reasoning": "Kết nối Turing -> NLP -> Một tác vụ cụ thể (word alignment)."
+  },
+  {
+    "question": "Làm thế nào việc sử dụng mạng nơ-ron (Neural networks) của NeuroDimension lại có thể liên quan mật thiết đến các kỹ thuật phân tích dự đoán (Predictive analytics)?",
+    "reasoning": "Kết nối giữa công ty chuyên biệt và một lĩnh vực ứng dụng rộng hơn."
+  },
+  {
+    "question": "Các tác vụ Xử lý ngôn ngữ tự nhiên (NLP) như 'word alignment' ứng dụng các khái niệm về thuật toán được định nghĩa từ thời kỳ của Alan Turing ra sao?",
+    "reasoning": "Truy vấn ngược từ ứng dụng về nguồn gốc thuật toán."
+  },
+  {
+    "question": "Tại sao Alan Turing được coi là người đặt nền móng cho trí tuệ nhân tạo dù các công nghệ như Neural Networks chỉ bùng nổ sau này?",
+    "reasoning": "Phân tích tầm ảnh hưởng dài hạn của Turing."
+  },
+  {
+    "question": "Mối quan hệ giữa 'Predictive analytics' và 'Machine learning' trong bối cảnh các thuật toán hiện đại là gì?",
+    "reasoning": "Làm rõ mối quan hệ bao hàm giữa hai khái niệm."
+  },
+  {
+    "question": "NeuroDimension tập trung vào những khía cạnh nào của mạng nơ-ron (Neural Networks) để hỗ trợ các bài toán phân tích dữ liệu?",
+    "reasoning": "Tìm hiểu chi tiết về hoạt động của doanh nghiệp trong đồ thị."
+  },
+  {
+    "question": "Sự khác biệt giữa cách tiếp cận thuật toán của Turing và cách tiếp cận dựa trên dữ liệu của Machine learning là gì?",
+    "reasoning": "So sánh hai trường phái tư duy trong đồ thị."
+  },
+  {
+    "question": "Làm thế nào các khái niệm trong 'Bitext word alignment' có thể được tối ưu hóa bằng các mạng nơ-ron từ các công ty như NeuroDimension?",
+    "reasoning": "Kết nối giữa một tác vụ NLP và một công ty Neural Network."
+  },
+  {
+    "question": "Alan Turing đã dự đoán gì về khả năng 'suy nghĩ' của máy tính mà ngày nay NLP đang cố gắng thực hiện?",
+    "reasoning": "Kết nối triết lý Turing với thực tiễn NLP."
+  },
+  {
+    "question": "Tại sao 'Algorithm' lại được coi là ngôn ngữ chung giữa Alan Turing và các hệ thống Machine Learning hiện đại?",
+    "reasoning": "Sử dụng 'Algorithm' làm node trung tâm để giải thích mối quan hệ."
+  },
+  {
+    "question": "Mạng nơ-ron (Neural networks) đã thay đổi cách chúng ta thực hiện phân tích dự đoán (Predictive analytics) như thế nào so với các thuật toán truyền thống?",
+    "reasoning": "Phân tích sự dịch chuyển công nghệ trong đồ thị."
+  },
+  {
+    "question": "Nếu không có các định nghĩa về thuật toán của Alan Turing, liệu ngành Machine Learning có thể phát triển như hiện nay không?",
+    "reasoning": "Câu hỏi giả định để kiểm tra sự phụ thuộc giữa các node."
+  },
+  {
+    "question": "Các kỹ thuật trong 'Bitext word alignment' có sử dụng các thuật toán dựa trên logic của Turing không?",
+    "reasoning": "Kết nối sâu giữa toán học rời rạc và xử lý ngôn ngữ."
+  },
+  {
+    "question": "NeuroDimension đã đóng góp gì vào hệ sinh thái ứng dụng mạng nơ-ron trong những năm họ hoạt động?",
+    "reasoning": "Khai thác thông tin thực thể doanh nghiệp."
+  },
+  {
+    "question": "Làm thế nào 'Predictive analytics' tận dụng được sức mạnh của mạng nơ-ron để tăng độ chính xác?",
+    "reasoning": "Kết nối ứng dụng và công nghệ cốt lõi."
+  },
+  {
+    "question": "Sự giao thoa giữa toán học (qua Alan Turing) và ngôn ngữ học (qua NLP) được thể hiện như thế nào trong đồ thị tri thức này?",
+    "reasoning": "Truy vấn về sự giao thoa liên ngành."
+  },
+  {
+    "question": "Tại sao các công ty công nghệ như NeuroDimension lại quan tâm đến việc phát triển các thuật toán mạng nơ-ron thích nghi (adaptive systems)?",
+    "reasoning": "Tìm hiểu về đặc tính kỹ thuật của thực thể."
+  },
+  {
+    "question": "Tầm quan trọng của việc thống nhất thực thể (Entity Resolution) khi nói về các công trình của Alan Turing trong các tài liệu khác nhau là gì?",
+    "reasoning": "Câu hỏi meta về chính quá trình xử lý dữ liệu của bài lab."
+  }
+]
